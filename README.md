@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2937,100:2f5fd0&height=170&section=header&text=Ibrohim%20Elmurodov&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer&descAlignY=60&descSize=18" width="100%" alt="Ibrohim Elmurodov, AI Engineer" />
+
 ## Hi, I'm Ibrohim
 
 AI engineer in Tashkent. I build tools that let AI operate real software: MCP servers, agent workspaces, voice assistants, and the occasional model trained from scratch.
@@ -24,7 +26,16 @@ AI engineer in Tashkent. I build tools that let AI operate real software: MCP se
 
 ### Stack
 
-Python · TypeScript · Rust · Kotlin · React · Electron · Tauri · Expo · PyTorch · MCP · Claude Code
+<img src="https://skillicons.dev/icons?i=py,ts,rust,kotlin,react,vue,electron,tauri,pytorch,nodejs,tailwind,git" alt="Python, TypeScript, Rust, Kotlin, React, Vue, Electron, Tauri, PyTorch, Node.js, Tailwind, Git" />
+
+Plus MCP, Claude Code and Expo / React Native.
+
+### Stats
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/3-stats.svg">
+  <img src="./profile-summary-card-output/github/3-stats.svg" alt="GitHub stats" />
+</picture>
 
 ---
 
